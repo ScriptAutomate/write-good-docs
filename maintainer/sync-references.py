@@ -7,6 +7,10 @@ Downloads the tag's release archive from GitLab (no git needed), copies
 every content-type dir (any top-level dir holding a guide_*.md) verbatim
 plus writing-tips.md, regenerates references/UPSTREAM.md, and rewrites
 the content-type tables in SKILL.md from upstream's index.json.
+Before writing anything, it checks that the hand-written type names in
+SKILL.md's "Commonly confused pairs" and README.md's pack table still
+exist in the release (and pack); after, it lists new types that no pair
+mentions. It never writes those hand-written parts itself.
 Deterministic: re-running against the same tag leaves no diff.
 
 --zip uses a local archive instead of downloading it. The commit date
@@ -37,10 +41,18 @@ ROLES = [("template", "T"), ("guide", "G"), ("process", "P"),
          ("resources", "R"), ("example", "E")]
 BEGIN = "<!-- BEGIN generated: content types (maintainer/sync-references.py) -->"
 END = "<!-- END generated: content types -->"
+# README.md's hand-written pack table: row label -> index.json pack key.
+README_PACKS = {
+    "Core documentation": "core",
+    "Open source community": "community",
+    "Miscellaneous": "misc",
+}
+PAIRS_HEADING = "Commonly confused pairs"
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
 REFS = SKILL_ROOT / "references"
 SKILL_MD = SKILL_ROOT / "SKILL.md"
+README_MD = SKILL_ROOT / "README.md"
 
 
 def die(msg):
@@ -99,6 +111,46 @@ def group_by_pack(index, slugs):
     if indexed != set(slugs):
         die(f"dirs missing from index.json: {sorted(set(slugs) - indexed)}")
     return by_pack
+
+
+def pair_types(skill):
+    """Type names in the hand-written 'Commonly confused pairs' list:
+    each bullet's bold label, split on ' vs '."""
+    start = skill.find(PAIRS_HEADING)
+    if start < 0:
+        die(f"SKILL.md lacks the {PAIRS_HEADING!r} list")
+    section = skill[start:].split("\n## ", 1)[0]
+    labels = re.findall(r"^- \*\*(.+?)\*\*:", section, re.M)
+    if not labels:
+        die(f"SKILL.md's {PAIRS_HEADING!r} list has no '- **a vs b**:' bullets")
+    return {name.strip() for label in labels for name in label.split(" vs ")}
+
+
+def readme_examples(readme):
+    """README.md's pack table: (row label, pack key, [types])."""
+    rows = []
+    for label, pack in README_PACKS.items():
+        m = re.search(rf"^\| {re.escape(label)} \| (.+?) \|$", readme, re.M)
+        if not m:
+            die(f"README.md's pack table lacks a {label!r} row")
+        rows.append((label, pack, [s.strip() for s in m.group(1).split(",")]))
+    return rows
+
+
+def check_hand_written(skill, readme, by_pack, slugs):
+    """Fail if hand-written text names a type the new release lacks, or
+    lists a README example under a pack it no longer belongs to. Runs
+    before any file is written, so a stale reference changes nothing."""
+    problems = [f"SKILL.md {PAIRS_HEADING!r} names {name!r}, which this release lacks"
+                for name in sorted(pair_types(skill) - set(slugs))]
+    for label, pack, examples in readme_examples(readme):
+        in_pack = {s for s, _ in by_pack[pack]}
+        problems += [f"README.md pack table lists {s!r} under {label!r}, "
+                     f"which this release doesn't have in that pack"
+                     for s in examples if s not in in_pack]
+    if problems:
+        die("hand-written type references are stale; fix them, then run the "
+            "script again:\n  " + "\n  ".join(problems))
 
 
 def render_tables(by_pack):
@@ -177,6 +229,7 @@ def main():
         if not new_types:
             die("no content-type dirs found in the archive")
         by_pack = group_by_pack(json.loads((src / "index.json").read_text()), new_types)
+        check_hand_written(skill, README_MD.read_text(), by_pack, new_types)
 
         REFS.mkdir(exist_ok=True)
         old_types = type_dirs(REFS)
@@ -199,8 +252,10 @@ def main():
         print("added types: " + " ".join(added))
     if removed:
         print("removed types: " + " ".join(removed))
-    if added or removed:
-        print("SKILL.md tables are regenerated; review the 'Commonly confused pairs' list by hand")
+    unpaired = sorted(set(added) - pair_types(skill))
+    if unpaired:
+        print(f"new types in no {PAIRS_HEADING!r} entry: " + " ".join(unpaired))
+        print("review that list in SKILL.md by hand; not every type needs a pair")
 
 
 if __name__ == "__main__":

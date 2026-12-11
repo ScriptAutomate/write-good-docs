@@ -170,6 +170,11 @@ When TGDP publishes a new release tag:
      date
    - regenerates the content-type tables in `SKILL.md` from upstream's
      `index.json`
+   - checks the hand-written type names first: every type in the
+     "Commonly confused pairs" list in `SKILL.md`, and every example in
+     the pack table in `README.md`, must still exist in that release and
+     pack. If any is stale, the script lists them all and stops before
+     changing any files.
 
 2. Review the changes:
 
@@ -178,11 +183,16 @@ When TGDP publishes a new release tag:
    git diff SKILL.md references/UPSTREAM.md
    ```
 
-3. If the script printed `added types:` or `removed types:`, review the
-   "Commonly confused pairs" list in `SKILL.md` by hand. If upstream
-   introduced a new pack, the script stops with `unknown pack`. In that
-   case, add the pack to `PACKS` in `maintainer/sync-references.py` and
-   run the script again.
+3. If the script printed `new types in no 'Commonly confused pairs'
+   entry:`, decide for each listed type whether readers could mistake it
+   for another one. If they could, add a pair to that list in `SKILL.md`.
+   Not every type needs one. Writing the pairs is left to you on
+   purpose: which types get confused, and why, is a judgment call.
+
+   If upstream introduced a new pack, the script stops with
+   `unknown pack`. In that case, add the pack to `PACKS` in
+   `maintainer/sync-references.py`, add a row for it to the pack table in
+   `README.md` and to `README_PACKS`, then run the script again.
 
 Running the script twice with the same tag produces no changes.
 
@@ -199,6 +209,8 @@ Running the script twice with the same tag produces no changes.
 |---|---|
 | `SKILL.md lacks the ... markers` | The `BEGIN generated` or `END generated` comment in `SKILL.md` was removed. Restore both, then run the script again. |
 | `index.json lists '<type>' but the archive has no such dir`, or `dirs missing from index.json` | Upstream's index and folders disagree. The script stops before changing any files. Report the problem to TGDP. |
+| `hand-written type references are stale` | A type in the "Commonly confused pairs" list was removed or renamed upstream, or a `README.md` pack-table example moved to another pack. Fix each listed line, then run the script again. No files were changed. |
+| `README.md's pack table lacks a '<label>' row` or `SKILL.md lacks the 'Commonly confused pairs' list` | A heading or row the check reads was renamed or removed. Restore it, or update `README_PACKS` or `PAIRS_HEADING` in the script to match. |
 | `archive comment is not a commit SHA` | The file isn't a GitLab release archive. Use the archive URL for the tag, or remove `--zip`. |
 
 ## Report issues

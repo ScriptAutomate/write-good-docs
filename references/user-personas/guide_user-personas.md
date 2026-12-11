@@ -22,10 +22,10 @@ User personas are the initial step in a series of UX tools and practices. Once y
 
 The following indicates how user personas fit within the context of other UX methods.
 
-|          | User persona  | User story | User flow | User journey |
+| | User persona | User story | User flow | User journey |
 | -------- | ------------- | ---------- | --------- | ------------ |
-| Focus    | Who are your users? | What features do users need and why? | How will users complete this task? | Where can you ease users' overall experience? |
-| Content  | Detailed description or outline |  Concise statement | Visual representation of steps | Comprehensive map or log |
+| Focus | Who are your users? | What features do users need and why? | How will users complete this task? | Where can you ease users' overall experience? |
+| Content | Detailed description or outline | Concise statement | Visual representation of steps | Comprehensive map or log |
 
 ## What is a user persona?
 
@@ -39,10 +39,10 @@ User personas are often confused with customer personas from marketing. While th
 
 To compare how a user persona is different than a customer persona, see the following:
 
-| Type        | Driving Question | Used by | Output | Goals |
-| ----------- | ----------- |----------- |----------- |----------- |
-| User Persona| How do users interact with our product?|Developers, UX designers, tech writers, or product managers.|Product design decisions, feature deployment decisions, documentation decisions, user onboarding, internal style guides, or community updates. | <ul><li>To see users as people.</li><li>To minimize friction through a user's journey.</li><li>To identify user-centered features and updates.</li><li>To inform style and voice for documentation.</li>|
-| Customer Persona| What would motivate customers to buy more of our product?| Marketing teams, advertising agencies, content strategists, or public relations consultants.|Marketing campaigns, landing pages, social media, blog posts, white papers, internal style guides, or internal and public communications.|<ul><li>To encourage more customers to buy products or services.</li><li>To answer buyers' pain points.</li><li>To build trust and brand loyalty.</li><li>To achieve revenue goals.</li>|
+| Type | Driving Question | Used by | Output | Goals |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| User Persona | How do users interact with our product? | Developers, UX designers, tech writers, or product managers. | Product design decisions, feature deployment decisions, documentation decisions, user onboarding, internal style guides, or community updates. | <ul><li>To see users as people.</li><li>To minimize friction through a user's journey.</li><li>To identify user-centered features and updates.</li><li>To inform style and voice for documentation.</li> |
+| Customer Persona | What would motivate customers to buy more of our product? | Marketing teams, advertising agencies, content strategists, or public relations consultants. | Marketing campaigns, landing pages, social media, blog posts, white papers, internal style guides, or internal and public communications. | <ul><li>To encourage more customers to buy products or services.</li><li>To answer buyers' pain points.</li><li>To build trust and brand loyalty.</li><li>To achieve revenue goals.</li> |
 
 ## Why do I need user personas?
 

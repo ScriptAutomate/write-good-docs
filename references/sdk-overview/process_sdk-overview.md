@@ -6,9 +6,9 @@ The SDK overview provides a clear, structured introduction to a software develop
 
 ## How to research an SDK overview
 
-When preparing to write an SDK overview, it’s important to gather the right context and content:
+When preparing to write an SDK overview, it's important to gather the right context and content:
 
-* **Understand the SDK’s purpose**. Start by clarifying what the SDK enables developers to do. Ask the product team:
+* **Understand the SDK's purpose**. Start by clarifying what the SDK enables developers to do. Ask the product team:
 
   * What core problems does it solve?
   * What integrations is it designed for?
@@ -25,22 +25,22 @@ When preparing to write an SDK overview, it’s important to gather the right co
   Clearly defining the audience ensures the overview is clear, relevant, and easy to understand.
 
 * **Collect reference materials**. Collecting reference materials is needed to ensure the document is accurate, clear, and useful for developers. It helps you:
-  * Explain the SDK’s purpose and value clearly.
+  * Explain the SDK's purpose and value clearly.
   * Highlight key use cases and workflows.
   * Provide accurate technical details, such as supported platforms and dependencies.
   * Align with industry standards and competitor expectations.
 
   Collect the following reference materials:
 
-  * **Product briefs or launch specs:** Help you understand the SDK’s goals, target audience, positioning, and core value proposition. They clarify why the SDK exists and what problems it solves.
+  * **Product briefs or launch specs:** Help you understand the SDK's goals, target audience, positioning, and core value proposition. They clarify why the SDK exists and what problems it solves.
   * **Code samples or quickstart guides:** Show how the SDK is used in practice. They help you identify common workflows, best practices, and the simplest path to getting started.
   * **API references:** Provide authoritative technical details, including methods, parameters, return values, and error handling. They ensure technical accuracy.
   * **Auth/license requirements:** Clarify setup steps, access limitations, and compliance needs. This prevents gaps in onboarding documentation.
   * **Platform compatibility notes:** Define supported environments, dependencies, version constraints, and limitations. This ensures developers know where and how the SDK works.
   * **Competitor SDK docs (for benchmarking):** Help you evaluate structure, depth, terminology, and developer experience expectations. They reveal industry standards and highlight opportunities to differentiate.
 
-* **Talk to developers or maintainers**. Interview the SDK’s engineers or maintainers. Understand how users are expected to get started and what issues typically arise. Avoid relying solely on engineers — they may sometimes focus on implementation details rather than the high-level purpose. Ask product owners or other product team members for context and the user perspective.
-* **Look for user goals**. What’s the fastest path to value for a developer? That first successful call, a working UI component, or a complete integration? Your overview should point to that.
+* **Talk to developers or maintainers**. Interview the SDK's engineers or maintainers. Understand how users are expected to get started and what issues typically arise. Avoid relying solely on engineers — they may sometimes focus on implementation details rather than the high-level purpose. Ask product owners or other product team members for context and the user perspective.
+* **Look for user goals**. What's the fastest path to value for a developer? That first successful call, a working UI component, or a complete integration? Your overview should point to that.
 * **Avoid some typical traps:**
 
   * Using outdated requirements.
@@ -50,7 +50,7 @@ When preparing to write an SDK overview, it’s important to gather the right co
 
 ## How to write an SDK overview
 
-An SDK overview is the entry point to your entire developer experience. It should give readers the “what, why, and how” in under five minutes.
+An SDK overview is the entry point to your entire developer experience. It should give readers the "what, why, and how" in under five minutes.
 
 ### Style tips
 
@@ -61,8 +61,8 @@ An SDK overview is the entry point to your entire developer experience. It shoul
 
   Example:
 
-  * Marketing tone: “Our powerful SDK makes integration effortless.”
-  * Documentation tone: “The SDK provides APIs for authentication and data retrieval.”
+  * Marketing tone: "Our powerful SDK makes integration effortless."
+  * Documentation tone: "The SDK provides APIs for authentication and data retrieval."
 
   Focus on what the SDK does, how it works, and any requirements or limitations. Avoid vague adjectives, such as powerful, seamless, best-in-class, and unsupported claims. Developers use documentation to understand implementation details and solve problems. Clear, specific, and actionable information builds trust more effectively than promotional language.
 
@@ -88,4 +88,3 @@ SDK overviews need frequent updates, especially in fast-moving developer platfor
 ---
 
 > Explore other templates from [The Good Docs Project](https://thegooddocsproject.dev/). Use our [feedback form](https://thegooddocsproject.dev/feedback/?template=<template>) to give feedback on this template.
-

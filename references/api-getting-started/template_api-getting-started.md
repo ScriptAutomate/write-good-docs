@@ -1,8 +1,8 @@
 # {Product} API getting started guide
 
-{For information about filling in this template, see the accompanying [[API getting started user guide](https://docs.google.com/document/d/1f-_BL2MhfzgoStdEmECw3VMTknFTGkkRavzw4jNFBTQ/edit#heading=h.hsi0enkkga6)].}
+{For information about filling in this template, see the accompanying [API getting started user guide](./guide_api-getting-started.md).}
 
-{This template includes writing instructions and boilerplate text so that you can customize the API [getting started user guide](https://docs.google.com/document/d/1f-_BL2MhfzgoStdEmECw3VMTknFTGkkRavzw4jNFBTQ/edit#heading=h.hsi0enkkga6), use it as-is, or completely replace it with your own text. This text is indicated in {curly brackets}. Make sure you delete or replace the content in the curly brackets with your own text.}
+{This template includes writing instructions and boilerplate text so that you can customize the API getting started guide, use it as-is, or completely replace it with your own text. This text is indicated in {curly brackets}. Make sure you delete or replace the content in the curly brackets with your own text.}
 
 This guide walks you through getting started with the {name of your product} API to {explain what the user will do or accomplish in the guide, such as making GET or POST requests, using the API to create an app, and so on}.
 
@@ -39,7 +39,7 @@ The base URL for all requests to the API is:
 
 ## Make your first API request
 
-This section demonstrates how to make your first API request to the {product name} API.   
+This section demonstrates how to make your first API request to the {product name} API.  
 To make your first API request:
 
 1. Select an API endpoint. See the API reference document for a list of endpoints.  
@@ -102,4 +102,4 @@ Congratulations on making your first API request! For additional information, ch
 
 ---
 
-> Explore other templates from [The Good Docs Project](https://gitlab.com/tgdp/templates). Use our [feedback form](https://thegooddocsproject.dev/feedback/) to give feedback on this template. 
+> Explore other templates from [The Good Docs Project](https://gitlab.com/tgdp/templates). Use our [feedback form](https://thegooddocsproject.dev/feedback/) to give feedback on this template.

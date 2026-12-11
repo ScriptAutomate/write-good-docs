@@ -8,7 +8,7 @@ A changelog records all significant and noteworthy modifications you make to eac
 
 Changelogs are often confused with release notes. They're both essential documents in software development for documenting and communicating product changes over time. However, there are several key differences between the two.
 
-|          | Changelogs | Release notes |
+| | Changelogs | Release notes |
 | -------- | ---------- | ------------- |
 | Audience | Technical product users or those interested in detailed code changes. | Technical and non-technical product users. |
 | Purpose | Document code changes made to a software project. | Describe changes to features and functionality at a high level. |

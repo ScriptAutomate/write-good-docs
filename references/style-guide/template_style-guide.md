@@ -1,4 +1,3 @@
-
 # {Your Project Name} style guide
 
 > If you need more information about how to fill in this template, read the accompanying [guide](./guide_style-guide.md).
@@ -51,11 +50,11 @@ capitalized.
 The table provides guidelines about the terms you should and should not use for
 consistency, listed in alphabetical order:
 
-Preferred Term  | Avoid These Terms  |  Explanation
---------------- | -----------------  |  -----------
-for example     | e.g.              |  Avoid non-English words
-people with disabilities  | <ul><li>the disabled</li><li>disabled people</li><li>people with handicaps</li><li>the handicapped</li></ul>  |  Use inclusive and bias-free language. See [Accessible Writing](#accessible-writing)
-that is         |  i.e.             |  Avoid non-English words
+Preferred Term | Avoid These Terms | Explanation
+--------------- | ----------------- | -----------
+for example | e.g. | Avoid non-English words
+people with disabilities | <ul><li>the disabled</li><li>disabled people</li><li>people with handicaps</li><li>the handicapped</li></ul> | Use inclusive and bias-free language. See [Accessible Writing](#accessible-writing)
+that is | i.e. | Avoid non-English words
 
 ## Topic types and templates
 
@@ -127,9 +126,9 @@ The following table describes the history of all decisions and revisions made to
 this style guide over time. This guide uses the Major.Minor.Patch
 [semantic versioning](https://semver.org/) convention.
 
-Edition  |  Date          |  Lead Author(s)    |  Link to Repository Commit/Tag
--------  |  ----          |  --------------    |  -----------------------------
-{0.1}    |  {YYYY-MM-DD}  |  {Your name here}  |  First draft of Style Guide
+Edition | Date | Lead Author(s) | Link to Repository Commit/Tag
+------- | ---- | -------------- | -----------------------------
+{0.1} | {YYYY-MM-DD} | {Your name here} | First draft of Style Guide
 
 ## Decision log
 
@@ -139,9 +138,9 @@ needed.}
 The following table describes the history of all decisions made to this style
 guide over time:
 
-Ref  |  Date         |  Description                               |  Agreed to by
----  |  ----         |  -----------                               |  ------------
-1    | {YYYY-MM-DD}  |  {Explain the decision that was made here} |  {Name or role}
+Ref | Date | Description | Agreed to by
+--- | ---- | ----------- | ------------
+1 | {YYYY-MM-DD} | {Explain the decision that was made here} | {Name or role}
 
 ---
 

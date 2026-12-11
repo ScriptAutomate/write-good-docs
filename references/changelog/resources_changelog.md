@@ -15,13 +15,13 @@ The authors of this template want to acknowledge the resources that were consult
 
 | Source material | Best practice or section |
 | -------- | ---------- |
-|[Keep a changelog](https://keepachangelog.com/en/1.1.0/)| Guiding principles and tags for changelogs. Also includes a general FAQ about changelogs, formatting, and maintenance. |
-|[Common changelog](https://common-changelog.org)| Demonstrates a different style and formatting method than Keep a Changelog. Also includes general tips and examples. |
-|[Writing good changelog entries](https://docs.gitlab.com/ee/development/changelog.html#writing-good-changelog-entries)| Contains examples of good and bad changelog entries. Explains what makes each example good or bad.  |
-|[Changelog example, format and how to write a changelog?](https://amoeboids.com/blog/changelog-how-to-write-good-one/)| Details how to maintain a changelog.|
-|[The dos and don'ts of keeping a changelog](https://devm.io/programming/dos-donts-keeping-changelog-147373) | Has a helpful "What Not to Do" section.|
-|[A Beginner's Guide to Git - What is a Changelog and How to Generate it](https://www.freecodecamp.org/news/a-beginners-guide-to-git-what-is-a-changelog-and-how-to-generate-it/) | How to automate changelogs, including different changelogs automation tools.|
-|[CVE Program Mission](https://www.cve.org/) | Provides information about CVE's, how to report them, and what the CVE Program does.|
+| [Keep a changelog](https://keepachangelog.com/en/1.1.0/) | Guiding principles and tags for changelogs. Also includes a general FAQ about changelogs, formatting, and maintenance. |
+| [Common changelog](https://common-changelog.org) | Demonstrates a different style and formatting method than Keep a Changelog. Also includes general tips and examples. |
+| [Writing good changelog entries](https://docs.gitlab.com/ee/development/changelog.html#writing-good-changelog-entries) | Contains examples of good and bad changelog entries. Explains what makes each example good or bad. |
+| [Changelog example, format and how to write a changelog?](https://amoeboids.com/blog/changelog-how-to-write-good-one/) | Details how to maintain a changelog. |
+| [The dos and don'ts of keeping a changelog](https://devm.io/programming/dos-donts-keeping-changelog-147373) | Has a helpful "What Not to Do" section. |
+| [A Beginner's Guide to Git - What is a Changelog and How to Generate it](https://www.freecodecamp.org/news/a-beginners-guide-to-git-what-is-a-changelog-and-how-to-generate-it/) | How to automate changelogs, including different changelogs automation tools. |
+| [CVE Program Mission](https://www.cve.org/) | Provides information about CVE's, how to report them, and what the CVE Program does. |
 
 ---
 

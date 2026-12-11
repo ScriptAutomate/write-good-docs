@@ -1,4 +1,3 @@
-
 # README process
 
 Thank you for downloading this template from The Good Docs Project\! Before using the template, read this document for best practices about how to research, write, and maintain this type of content.

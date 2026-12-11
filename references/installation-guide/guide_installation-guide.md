@@ -36,11 +36,11 @@ An installation guide shows how to install the product (as a procedure), while a
 ​
 The key differences are listed in the following table:
 
-|          | **installation guide** | **how-to guide** |
-| -------  | --------------         | -------------------- |
-| Audience |Systems administrators and users who require detailed instructions and technical details when setting-up and installing a software product.| Users with a less technical background who want to set-up and install a software product.   |
-|  Scope   |  An installation guide provides specific instructions on how to install and set up a particular software product.   |  A how-to guide takes the user through a series of steps required to perform a specific task to solve a particular problem.  |
-|   Format | An installation guide is a prerequisite document a user reads before considering How-to Guides; because you need the product itself installed before you solve any problem related to that product. Due to the broad scope and availability of different variables and conditions in which an installation guide would function, an installation guide should be independent of a how-to guide.    |  how-to guide (or even a Tutorial) may include installation steps of the software or an application that needs to be installed as part of the How-to solution process. A hyperlink within the how-to guide would link back to the dedicated installation guide.  |
+| | **installation guide** | **how-to guide** |
+| ------- | -------------- | -------------------- |
+| Audience | Systems administrators and users who require detailed instructions and technical details when setting-up and installing a software product. | Users with a less technical background who want to set-up and install a software product. |
+| Scope | An installation guide provides specific instructions on how to install and set up a particular software product. | A how-to guide takes the user through a series of steps required to perform a specific task to solve a particular problem. |
+| Format | An installation guide is a prerequisite document a user reads before considering How-to Guides; because you need the product itself installed before you solve any problem related to that product. Due to the broad scope and availability of different variables and conditions in which an installation guide would function, an installation guide should be independent of a how-to guide. | how-to guide (or even a Tutorial) may include installation steps of the software or an application that needs to be installed as part of the How-to solution process. A hyperlink within the how-to guide would link back to the dedicated installation guide. |
 
 ## Before writing an installation guide
 

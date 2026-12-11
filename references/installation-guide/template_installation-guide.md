@@ -21,9 +21,9 @@ This guide explains the steps and instructions required to install {product name
 * Cloud providers, such as CodeSpaces, CodeSandBox, GitPod, etc.,) including a link to the right heading for all options.}
 
 | **Type** | **Description** | **More information** |
-| --------- | ----------------- | -------------------  |
-| {Name of installation type}   | {Description of installation type} | {Link to the relevant installation steps section}                   |
-| {Name of installation type}   | {Description of installation type} | {Link to the relevant installation steps section}                                       |
+| --------- | ----------------- | ------------------- |
+| {Name of installation type} | {Description of installation type} | {Link to the relevant installation steps section} |
+| {Name of installation type} | {Description of installation type} | {Link to the relevant installation steps section} |
 
 ## Overview
 
@@ -31,21 +31,21 @@ This guide explains the steps and instructions required to install {product name
 
 {Add a list of the available project versions, link to the installation guide for that version, and highlight the latest, beta, or stable version as listed in the following table:}
 
-| **Version** | **Build** | **Release Date** | **Status**                               |
-| --------    | --------- | -------- | ------- |
-| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy}      | {Latest}        |
-| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy}      | {Beta}          |
-| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy}      | {Stable}        |
+| **Version** | **Build** | **Release Date** | **Status** |
+| -------- | --------- | -------- | ------- |
+| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy} | {Latest} |
+| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy} | {Beta} |
+| [V {versionNumber}](#link) | {versionNumber release} | {dd/mm/yyyy} | {Stable} |
 
 {Explain the intended result of the installation, such as the commands, command aliases, major flags, available plugins, files downloaded, or application programs.}
 
 {Add a sequential end-to-end summary of the installation process that can serve as a quick link or reference section for users as listed in the following table:}
 
-|      | **Process** | **More information** |
+| | **Process** | **More information** |
 | ---- | ------------ | -------------------- |
-| 1. | Before installing, check the system requirements to ensure your computer is supported in the latest version of {product name}. | {Link to relevant documents}        |
-| 2. | Check the system prerequisites to install all the required {software,  dependencies, tools.}.   | {Link to relevant documents}                          |
-| 3. | {List additional steps.}          | {Link to relevant documents}                                    |
+| 1. | Before installing, check the system requirements to ensure your computer is supported in the latest version of {product name}. | {Link to relevant documents} |
+| 2. | Check the system prerequisites to install all the required {software,  dependencies, tools.}. | {Link to relevant documents} |
+| 3. | {List additional steps.} | {Link to relevant documents} |
 | 4. | Verify that the installation was successful. | {Link to relevant documents} |
 
 ## System requirements
@@ -68,8 +68,8 @@ Before installing {version number}, ensure you have:
 
 | **Type** | **Prerequisites** | **Note(s)** |
 | --------- | ----------------- | ------------ |
-| {Installation type name} | {Installation type prerequisites} | {Important considerations}          |
-| {Installation type name} | {Installation type prerequisites} | {Important considerations}          |
+| {Installation type name} | {Installation type prerequisites} | {Important considerations} |
+| {Installation type name} | {Installation type prerequisites} | {Important considerations} |
 
 ## Installation steps
 
@@ -184,8 +184,8 @@ Communicating with the product engineers and programmers is essential to keep th
 
 | **Term** | **Meaning** |
 | ------------------------------------- | ------------ |
-| {Term, acronym, or abbreviation}  | {Provide a definition of the term or acronym or abbreviation used in this guide.}     |
-| {Term, acronym, or abbreviation}  | {Provide a definition of the term or acronym or abbreviation used in this guide.}     |
+| {Term, acronym, or abbreviation} | {Provide a definition of the term or acronym or abbreviation used in this guide.} |
+| {Term, acronym, or abbreviation} | {Provide a definition of the term or acronym or abbreviation used in this guide.} |
 
 ---
 

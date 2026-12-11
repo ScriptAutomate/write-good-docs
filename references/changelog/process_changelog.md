@@ -13,10 +13,10 @@ We recommend collaborating with the department that manages changelogs at your o
 
 It's also important to think about how you will write your changelog: by manually drafting commit entries or by using a changelog automation tool. Changelog automation tools like [standard-version](https://github.com/conventional-changelog/standard-version) or [towncrier](https://pypi.org/project/towncrier/) generate a changelog based on your commits, which can save you time. Manually writing changelog entries might take longer, but you can be more selective with the entries that appear in the changelog.
 
-|          | Automation | Manual |
+| | Automation | Manual |
 | -------- | ---------- | ------------- |
-| Time | Takes less time to generate. | May take more time to write each entry.|
-| Onboarding | Can require readers and writers to learn, install, and configure specific tooling to generate content. | Has little to no learning curve for readers and writers.  |
+| Time | Takes less time to generate. | May take more time to write each entry. |
+| Onboarding | Can require readers and writers to learn, install, and configure specific tooling to generate content. | Has little to no learning curve for readers and writers. |
 | Readability | Tooling can cause all commits to be included, which may make the changelog harder to read. | Allows more agency for writers when deciding what is necessary to include in a changelog. |
 
 ### Additional considerations

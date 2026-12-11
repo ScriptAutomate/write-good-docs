@@ -59,15 +59,19 @@ every documentation project needs. Files column: **T**emplate,
 
 | Type | Use it for | Files |
 |---|---|---|
-| [api-getting-started](references/api-getting-started/) | API getting started describes the easiest way for readers to achieve a result that shows off the capabilities of your service. | T G P R |
+| [api-getting-started](references/api-getting-started/) | API getting started guides help new users with the process of creating a minimum working example with your API. | T G P R |
 | [api-reference](references/api-reference/) | API references are technical manuals that provide API specifications and integration instructions to help your audience understand the service. | T G E |
 | [contact-support](references/contact-support/) | A contact support page typically includes a list of the communication channels, discussion forums, and links to other resources to assist users with issues that they are having with your product. | T G P R |
-| [glossary](references/glossary/) | A reference document that lists and organizes terms and their definitions that are unique to your organization or which you use in a specific way. | T G P R |
+| [glossary](references/glossary/) | A reference document that lists and organizes terms and their definitions that are unique to your organization or which you use in a specific way. | T G P R E |
 | [installation-guide](references/installation-guide/) | An installation guide explains all the necessary steps to install the product and set it up for further use. | T G P R |
+| [meeting-notes](references/meeting-notes/) | Meeting notes are essential tools for keeping track of key points, action items, and decisions in a team meeting. They serve as a shared record and reference for understanding team member responsibilities and important information. | T G P R |
 | [quickstart](references/quickstart/) | A quickstart introduces your users to your application for the first time. It focuses on the primary feature of the application and helps your users to start using the application as quickly as possible. | T G |
+| [runbook](references/runbook/) | A runbook is a detailed how-to guide for completing a commonly repeated task or procedure within a company's IT operations process. Runbooks are frequently used by IT teams, customer support representatives, and engineers when troubleshooting common issues that need to be resolved by following a standardized process. | T G P R |
+| [sdk-getting-started](references/sdk-getting-started/) | An SDK getting started guide helps developers install, configure, and run a software development kit (SDK) for the first time. They are often the first documentation developers read when evaluating an SDK. They are usually updated alongside SDK releases to ensure that installation instructions, setup steps, and code examples still work with the updated SDK. | T G P R |
 | [sdk-overview](references/sdk-overview/) | An SDK overview is a high-level introduction that explains what the SDK does, who it's for, and how to use it. It provides readers with a clear understanding of the SDK's purpose, requirements, and key features. | T G P R |
-| [style-guide](references/style-guide/) | A style guide provides project contributors with general guidelines for writing project documentation. | T G |
+| [style-guide](references/style-guide/) | A style guide provides project contributors with general guidelines for writing project documentation. | T G E |
 | [terminology-system](references/terminology-system/) | Using this template, writing teams can ensure they consistently use and translate the same terms across all the documentation in their system. (`.csv`/`.htm` templates) | T G P R E |
+| [user-goals-and-objectives](references/user-goals-and-objectives/) | A pre-writing template that guides writers to define their users' real-world goals and the knowledge and tasks users need to achieve those goals with the tool. | T G P R |
 | [user-personas](references/user-personas/) | User personas are a framework to identify the characteristics that differentiate each user type for your product or service. Discovering more about your users will help you make user-centric product decisions and produce better documentation. | T G P R |
 <!-- END generated: content types -->
 
@@ -81,6 +85,17 @@ Commonly confused pairs — decide deliberately:
   a changelog is the comprehensive, technical record.
 - **concept vs reference**: concept explains *why/what it means*;
   reference lists *what exists* for lookup.
+- **how-to vs runbook**: how-to gets an end user through one task;
+  runbook is an operations team's standard procedure for an incident or
+  routine task, written for readers who already know the system.
+- **quickstart vs api-getting-started vs sdk-getting-started**:
+  quickstart gets anyone to the product's main feature fast; the
+  getting-started types take developers from setup to a first working
+  code example with one API or SDK (sdk-overview explains *what* the
+  SDK is, not how to start).
+- **user-personas vs user-goals-and-objectives**: both are pre-writing;
+  personas define *who* the users are, goals and objectives define what
+  they need to know and do.
 
 ## File roles
 

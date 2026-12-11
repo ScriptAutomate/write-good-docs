@@ -47,7 +47,7 @@ At this stage, look at as many examples of working glossaries as possible. The r
 
 Tables in text documents and spreadsheets are popular formats for a new glossary. We've summarized some pros, cons, file formats, and possible use cases for both types in the table below.
 
-|  | Table in a text document | Spreadsheet |
+| | Table in a text document | Spreadsheet |
 | -- | -- | -- |
 | **Pros** | - Reader-friendly. <br>- Easy to share publicly on a website. <br>- Easy to add new terms by adding rows. | - Easy to convert to machine readable formats.<br>- Easy to expand terms and term data by adding columns or rows. <br>- Easy to sort and filter. |
 | **Cons** | - Requires manual sorting. | - Not always reader-friendly. <br>- More difficult to copy into target documents such as Word, Google Docs, or Markdown. |

@@ -17,7 +17,7 @@ How-tos are often confused with [tutorials](https://gitlab.com/tgdp/templates/-/
 | Tutorial | How-to |
 | -------- | ------ |
 | Learning-oriented: Helps beginners or expert users learn a new feature in a hands-on way. | Task-oriented: Helps an expert user accomplish a task or troubleshoot an issue. |
-| Follows a carefully managed part from the start to the end. | Aims for a successful result and guides the user along the safest, surest way to the goal.|
+| Follows a carefully managed part from the start to the end. | Aims for a successful result and guides the user along the safest, surest way to the goal. |
 | Eliminates any unexpected scenarios and provides users with a successful finish. | Alerts the user to the possibility of unexpected scenarios and guides how to deal with them. |
 | Assumes that users do not have any practical knowledge and must explicitly state any tools, file configurations, conceptual details, and so on. | Assumes that users have practical knowledge of tools, file configurations, applications, and so on. |
 

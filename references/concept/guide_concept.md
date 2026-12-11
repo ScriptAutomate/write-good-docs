@@ -212,7 +212,7 @@ Consider the following practices:
 
 ### Language
 
-The language used in your concept document should prioritize clarity and simplicity, tailored to the audience's expertise level. 
+The language used in your concept document should prioritize clarity and simplicity, tailored to the audience's expertise level.
 To enhance accessibility:
 
 * **Minimize jargon**: Strive to minimize the use of domain-specific jargon and technical terms to make the document more accessible, especially for new users.

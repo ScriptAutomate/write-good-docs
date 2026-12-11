@@ -14,7 +14,7 @@ The authors of this template want to acknowledge the resources that were consult
 
 | Source material | Best practice or section |
 | :---- | :---- |
-| [Tom Johnson's Learn API Documentation course](https://idratherbewriting.com/learnapidoc/docapis_doc_getting_started_section.html) | This course provides comprehensive explanations, examples, and processes for creating API documentation. We found the tips and resources in the API Getting Started section of the course invaluable in creating this template.   |
+| [Tom Johnson's Learn API Documentation course](https://idratherbewriting.com/learnapidoc/docapis_doc_getting_started_section.html) | This course provides comprehensive explanations, examples, and processes for creating API documentation. We found the tips and resources in the API Getting Started section of the course invaluable in creating this template. |
 | [ReadME's article on effective API quickstarts](https://blog.readme.com/the-most-effective-api-quickstarts-in-8-examples/) | This article provides a useful collection of examples of effective API getting started guides. The getting started examples referenced in the article were helpful in building the template for this guide. |
 
 ---

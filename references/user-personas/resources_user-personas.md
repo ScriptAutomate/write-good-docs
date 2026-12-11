@@ -30,16 +30,16 @@ The following high-quality examples of user personas inspired this template and 
 
 The authors of this template want to acknowledge the resources that were consulted in the making of this template and how it informed certain elements of the template:
 
-| Source        | Description  |
-|---------------|--------------|
+| Source | Description |
+| --------------- | -------------- |
 | Microsoft: [Personas: Practice and Theory](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/pruitt-grudinold.pdf) | Definition: personas are first and foremost a tool for communication among teams. |
-| Nielsen Norman Group: [Personas Make Users Memorable for Product Team Members](https://www.nngroup.com/articles/persona/) | The benefits of using personas.|
+| Nielsen Norman Group: [Personas Make Users Memorable for Product Team Members](https://www.nngroup.com/articles/persona/) | The benefits of using personas. |
 | UX Matters: [Using Personas During Design and Documentation](https://www.uxmatters.com/mt/archives/2010/10/using-personas-during-design-and-documentation.php) | Example sequence for using user personas during a documentation project. |
 | Heavybit: [Using User Research as a Pre-Product-Market Fit Tactic](https://www.heavybit.com/library/article/user-research-product-market-fit-tactic/) | The dos and don'ts of navigating user research. |
 | UX Planet: [Understanding Your Users: A Comprehensive Guide to Creating Effective User Personas](https://uxplanet.org/understanding-your-users-a-comprehensive-guide_to-creating-effective-user-personas-b3f347113749) | Mixing qualitative and quantitative data from user research is a good way to gain a more complete understanding of user perspectives. |
 | CXL: [How to Build Robust User Personas in Under a Month](https://cxl.com/blog/user-personas/) | How to use surveys and quantitative data for creating user personas. |
 | Nick Stiles: [Why User Personas Aren't User-Friendly & How to Fix Them](https://medium.com/design-ibm/why-user-personas-arent-user-friendly-how-to-fix-them-33d27d392d60#:~:text=Without%20them%2C%20%E2%80%9Cthe%20user%E2%80%9D,needs%2C%20goals%2C%20and%20motivations) | Prioritize form over function when creating personas. |
-| Nielsen Norman Group: [Why personas fail](https://www.nngroup.com/articles/why-personas-fail/)| Adapt your personas to the scope of your project. |
+| Nielsen Norman Group: [Why personas fail](https://www.nngroup.com/articles/why-personas-fail/) | Adapt your personas to the scope of your project. |
 | Christin Roman: [The Problems with Personas](https://medium.com/typecode/the-problem-with-personas-b6734a08d37a) | Common mistakes when working with personas. |
 | Matt Eland: [Personas in Writing](https://dev.to/integerman/personas-in-writing-1mk8) | An example use of personas for writing purposes. |
 

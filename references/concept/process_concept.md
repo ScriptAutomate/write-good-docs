@@ -134,12 +134,12 @@ If you go with a diagram option, regardless of the type it should
 represent relationships between key components, providing a
 comprehensive overview of the concept's structure and connections.
 
-| Diagram Type    | Value                                                                                                                                              | When to Use                                                                                                                              |
-|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| Context Diagram | Provides an overview of system components and their interactions.                                                                                 | Use when illustrating how the concept fits into a broader framework or ecosystem.                                                       |
-| Flowchart       | Represents step-by-step processes and decision points. For example, how the concept evolved or which decisions were made throughout the evolution. | Ideal for explaining sequential procedures or illustrating decision-making within the concept.                                          |
-| Decision Tree   | Depicts decision scenarios and outcomes.                                                                                                          | Effective when presenting choices and consequences related to the concept.                                                              |
-| Infographic     | Utilizes visuals and icons to convey complex information.                                                                                         | Suitable for providing a high-level overview of the concept, especially when visual appeal is crucial. Can be used to visualize numbers. |
+| Diagram Type | Value | When to Use |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Context Diagram | Provides an overview of system components and their interactions. | Use when illustrating how the concept fits into a broader framework or ecosystem. |
+| Flowchart | Represents step-by-step processes and decision points. For example, how the concept evolved or which decisions were made throughout the evolution. | Ideal for explaining sequential procedures or illustrating decision-making within the concept. |
+| Decision Tree | Depicts decision scenarios and outcomes. | Effective when presenting choices and consequences related to the concept. |
+| Infographic | Utilizes visuals and icons to convey complex information. | Suitable for providing a high-level overview of the concept, especially when visual appeal is crucial. Can be used to visualize numbers. |
 
 Incorporating visual aids follows principles of multimedia learning,
 notably [Mayer's spatial contiguity
@@ -230,11 +230,11 @@ pattern.
 
 It may look somewhat like this:
 
-| Version | Date       | Description                          |
-|---------|------------|--------------------------------------|
-| 2.0     | 2023-06-01 | Added a new limitation               |
-| 1.1     | 2023-02-01 | Enhanced explanation of key concepts |
-| 1.0     | 2023-01-01 | Initial Concept Document             |
+| Version | Date | Description |
+| --------- | ------------ | -------------------------------------- |
+| 2.0 | 2023-06-01 | Added a new limitation |
+| 1.1 | 2023-02-01 | Enhanced explanation of key concepts |
+| 1.0 | 2023-01-01 | Initial Concept Document |
 
 ---
 

@@ -6,7 +6,7 @@ Take a look at the following accompanying resources:
 
 * For step-by-step guidance on creating user personas, explore our [User personas process](process_user-personas.md).
 
-* To see examples and explanations about how to fill in this template, explore the [User persona template guide](guide_user-personas.md).
+* To see examples and explanations about how to fill in this template, explore the [User persona template guide](./guide_user-personas.md).
 
 * To read more from the sources that inspired and shaped our documents on user personas, explore our [User personas resources](resources_user-personas.md).
 
@@ -14,7 +14,7 @@ Take a look at the following accompanying resources:
 
 ## {Name or type of first user persona}
 
-{Use the [Process guide](process_user-personas.md)to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
+{Use the [Process guide](./process_user-personas.md) to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
 
 ### {Dimension: description}
 
@@ -72,7 +72,7 @@ Take a look at the following accompanying resources:
 
 ## {Name or type of second user persona}
 
-{Use the [Process guide](guide_user-personas.md)to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
+{Use the [Process guide](./process_user-personas.md) to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
 
 ### {Dimension: description}
 
@@ -130,7 +130,7 @@ Take a look at the following accompanying resources:
 
 ## {Name or type of third user persona}
 
-{Use the [Process guide](guide_user-personas.md) to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
+{Use the [Process guide](./process_user-personas.md) to help inform your selection process for the dimension and attributes. Choose the most important item from the following options for the dimension and remove it from the list. Keep the most relevant items as user persona attributes and eliminate unnecessary items for your project.}
 
 ### {Dimension: description}
 

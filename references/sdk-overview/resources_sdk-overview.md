@@ -24,15 +24,12 @@ The following high-quality examples of SDK overview documentation inspired this 
 
 This section lists the resources consulted for this template. The Recommendations section provides information on which templates are recommended for use.
 
-
 | Source Material                                                                                                                                                      | Best practice or section                                                                                                                                                                                                    |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Document360: SDK vs API: Choosing the Right Documentation Approach](https://document360.com/blog/documentation-approach-sdk-vs-api/) (Date of access: 15 Aug. 2025) | Introduces the SDK with a clear, concise overview: Explains that the SDK is language-specific and built on top of the API, enabling smooth integrations. Clarifies the relationship between the SDK and the underlying API. |
 | [I'd Rather Be Writing: SDK release process article added to API doc course](https://idratherbewriting.com/blog/sdk-release-process/) (Date of access: 15 Aug. 2025) | Begins with a concise overview of the SDK, explaining its purpose, supported programming languages, and the problems it addresses.                                                                                          |
 | [AWS: What's an SDK?](https://aws.amazon.com/what-is/sdk/) (Date of access: 15 Aug. 2025)                                                                            | Observes what makes a good SDK, highlighting essential components, tools, and best practices.                                                                                                                               |
 
-
 ---
 
 > Explore other templates from [The Good Docs Project](https://thegooddocsproject.dev/). Use our [feedback form](https://thegooddocsproject.dev/feedback/?template=<template>%20resources) to give feedback on this template.
-

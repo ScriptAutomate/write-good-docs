@@ -6,11 +6,11 @@ Thank you for downloading this template from The Good Docs Project! Before using
 
 A getting started guide is a document that walks the user through how to create a minimum working example with your API. You can also think of a getting started guide as a "Hello World" tutorial that includes a complete series of steps or actions that show the user how to use your API.
 
-|   | Getting started guide | Tutorial guide |
+| | Getting started guide | Tutorial guide |
 | :---- | :---- | :---- |
 | Target audience | Domain experts who know the problem space and want a quick setup or overview of your product | Beginners who are new to the problem space and require in-depth and comprehensive guidance |
 | Content | Basic steps and essential information | In-depth analysis and broader explanation of concepts |
-| Purpose | Help users get started  | Provide a comprehensive understanding of the problem space or product |
+| Purpose | Help users get started | Provide a comprehensive understanding of the problem space or product |
 | Scope | Immediate actions | Immediate actions and comprehensive explanations |
 
 ## Why do I need an API getting started guide?

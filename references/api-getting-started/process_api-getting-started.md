@@ -33,7 +33,7 @@ It's important to identify the audience and their goals so that the API getting 
 
 Getting started guides typically describe the primary functional requirements of the API or the business capabilities it enables to help developers understand what they can achieve with it. Use the "Introduction" section to provide a clear overview of what developers can achieve with the API. Keep it concise but informative, focusing on key features and practical use cases.
 
-Refer to the [Resources document](https://docs.google.com/document/d/1s__uFWhkMwWy5qKqTXY4gDaJvC62wCuz499dnC_YyRY/edit?tab=t.0#heading=h.utjrcnv3sr22) for examples and best practices on structuring the introduction effectively.
+Refer to the [Resources document](./resources_api-getting-started.md) for examples and best practices on structuring the introduction effectively.
 
 ## How to write an API getting started guide
 

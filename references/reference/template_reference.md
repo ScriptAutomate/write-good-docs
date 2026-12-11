@@ -1,6 +1,6 @@
 # Reference template
 
-> If you need more information about how to fill in this template, read the accompanying [guide](link to the template guide).
+> If you need more information about how to fill in this template, read the accompanying [guide](./guide_reference.md).
 
 > This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.
 
@@ -14,15 +14,15 @@
 
 {Table or other structured entry. Organize the tables or structured entries so that they appear in the same order as in the reference material.}
 
-| Field | Description | Example  |
+| Field | Description | Example |
 | :---- | :---- | :---- |
-|  |  |  |
+| | | |
 
 ## (Optional) Commands
 
 {Choose this reference format if you want to present the command information clearly and consistently. Use tables for structured command details, lists for quick references, or code blocks for readability. Ensure formatting aligns with the reference material and maintains consistency throughout the document.}
 
-{Short description including code or code blocks.} 
+{Short description including code or code blocks.}
 
 | Command | Description | Argument | Example |
 | :---- | :---- | :---- | :---- |

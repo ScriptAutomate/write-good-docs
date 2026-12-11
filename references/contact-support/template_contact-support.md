@@ -1,8 +1,8 @@
-{If you need more information about how to fill in this template, read the accompanying [Contact Support guide](../contact-support/guide_contact-support.md).}
+# Contact {company name or product name} support
+
+{If you need more information about how to fill in this template, read the accompanying [Contact Support guide](./guide_contact-support.md).}
 
 {This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.}
-
-# Contact {company name or product name} support
 
 {Write a hook to capture the attention of users and set a welcoming, friendly tone. For example, "Hi! How can we help you?".}
 

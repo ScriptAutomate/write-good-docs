@@ -88,7 +88,7 @@ The investigating moderator may involve another community moderator as an additi
 If the moderator who was contacted by an incident reporter intends to involve an additional community moderator for support or as a replacement, they should first inform the incident reporter, explain the circumstances, and offer the opportunity to withdraw their incident report if they are uncomfortable having another moderator involved.
 
 To promote impartiality, if the incident reporter is a community moderator themselves, then a different community moderator must handle the report.
-See [#preventing-conflicts-of-interest](Preventing conflicts of interest) for more information.
+See [Preventing conflicts of interest](#preventing-conflicts-of-interest) for more information.
 
 ### Overview
 

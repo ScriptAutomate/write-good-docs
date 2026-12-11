@@ -4,7 +4,7 @@
 
 ## Introduction
 
-An SDK overview is a high-level introduction that explains what the SDK does, who it’s for, and how to use it. It provides readers with a clear understanding of the SDK’s purpose, requirements, and key features.
+An SDK overview is a high-level introduction that explains what the SDK does, who it's for, and how to use it. It provides readers with a clear understanding of the SDK's purpose, requirements, and key features.
 
 The SDK overview sets the context for the rest of the SDK documentation and helps users quickly assess whether the SDK meets their needs.
 
@@ -44,7 +44,7 @@ The following table describes the differences between the SDK overview and the g
 
 * [Title](#about-the-title-section): Identifies the SDK and, if applicable, its platform or version.
 * [High-level summary](#about-the-high-level-summary-section): Briefly explains what the SDK is and why it exists.
-* [What’s in this SDK](#about-the-whats-in-this-sdk-section): Describes supported platforms, languages, and primary use cases.
+* [What's in this SDK](#about-the-whats-in-this-sdk-section): Describes supported platforms, languages, and primary use cases.
 * [Key features](#about-the-key-features-section): Summarizes the main capabilities of the SDK.
 * [Changelog reference](#about-the-changelog-reference-section): Indicates where to find version history and updates.
 * [Next steps](#about-the-next-steps-section): Guides readers to set up guides, samples, and additional resources.
@@ -104,7 +104,7 @@ Examples:
 
 ### About the What's in this SDK section
 
-Explain the purpose of the SDK. Make sure that the purpose answers the user question “Can I use this SDK in my environment, and what exactly does it cover?”
+Explain the purpose of the SDK. Make sure that the purpose answers the user question "Can I use this SDK in my environment, and what exactly does it cover?"
 
 Include:
 
@@ -321,4 +321,3 @@ Example:
 ---
 
 > Explore other templates from [The Good Docs Project](https://thegooddocsproject.dev/). Use our [feedback form](https://thegooddocsproject.dev/feedback/?template=<template>) to give feedback on this template.
-

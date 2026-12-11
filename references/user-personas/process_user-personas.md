@@ -46,16 +46,16 @@ To get the most use out of your user personas, integrate them at the start of yo
 
 The following table is an example project sequence of where user personas fit within the information development cycle.
 
-| Project stage      | Description |
+| Project stage | Description |
 | ----------- | ----------- |
-| Determine project goals| Identify key goals your project intends to accomplish.|
-| Survey existing user research | Look into which current user feedback data is available to you.|
+| Determine project goals | Identify key goals your project intends to accomplish. |
+| Survey existing user research | Look into which current user feedback data is available to you. |
 | Draft proto-personas | Brainstorm and outline a draft of your expected user personas. |
 | Validate user personas | Conduct user research by interviewing users or collecting their responses on surveys or questionnaires. |
-| Analyze results | Review user feedback data for patterns or key insights.|
+| Analyze results | Review user feedback data for patterns or key insights. |
 | Revise user personas | Add, eliminate, or modify user persona attributes and complete details for each attribute. |
 | Get feedback | Seek confirmation or feedback from your user community or internal stakeholders to ensure that your user personas are accurate. |
-| Maintain user personas | Update your user personas as needed, or measure impact.|
+| Maintain user personas | Update your user personas as needed, or measure impact. |
 
 ## Survey existing user research
 

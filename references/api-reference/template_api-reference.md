@@ -47,11 +47,11 @@ The {product} APIs use a {strategy-name} rate limiting strategy. The maximum num
 
 The {product} APIs use the following standard HTTP response codes:
 
-| Status code | Message           | Description   |
-|-------------|-------------------|---------------|
-| `200 OK`    | Request succeeds. | {description} |
-|             |                   |               |
-|             |                   |               |
+| Status code | Message | Description |
+| ------------- | ------------------- | --------------- |
+| `200 OK` | Request succeeds. | {description} |
+| | | |
+| | | |
 
 ### Errors
 
@@ -59,17 +59,17 @@ The {product} APIs use the following standard HTTP response codes:
 
 The {product} APIs use the following error types:
 
-| Error                                   | Description      |
-|-----------------------------------------|------------------|
+| Error | Description |
+| ----------------------------------------- | ------------------ |
 | [{ExampleErrorType}](#exampleerrortype) | {Failure in ...} |
-|                                         |                  |
-|                                         |                  |
+| | |
+| | |
 
 #### ExampleErrorType
 
-| Field          | Type     | Description                                      |
-|----------------|----------|--------------------------------------------------|
-| {errorType}    | {enum}   | {Predefined error codes. Possible enum values are x, y, ..., and z.} |
+| Field | Type | Description |
+| ---------------- | ---------- | -------------------------------------------------- |
+| {errorType} | {enum} | {Predefined error codes. Possible enum values are x, y, ..., and z.} |
 | {errorMessage} | {string} | {Additional information about why the error occurs.} |
 
 ## {Resource name}
@@ -78,11 +78,11 @@ The {resource name} is used to {functionality}.
 
 ### Data model
 
-| Attribute | Type   | Required? | Description                  |
-|-----------|--------|-----------|------------------------------|
-| {id}      | string | Required  | {Unique identifier of user}  |
-| {name}    | string | Optional  | {Name of user}               |
-|           |        |           |                              |
+| Attribute | Type | Required? | Description |
+| ----------- | -------- | ----------- | ------------------------------ |
+| {id} | string | Required | {Unique identifier of user} |
+| {name} | string | Optional | {Name of user} |
+| | | | |
 
 ### Example
 
@@ -94,11 +94,11 @@ The {resource name} is used to {functionality}.
 
 Use the following endpoints to interact with the {resource name} entities.
 
-| Method | Endpoint name                            | Description             |
-|--------|------------------------------------------|-------------------------|
-| POST   | {[Endpoint name A](#link_to_endpoint_a)} | Creates a {resource}.  |
-| GET    | {[Endpoint name B](#link_to_endpoint_b)} | Retrieves a {resource}. |
-|        |                                          |                         |
+| Method | Endpoint name | Description |
+| -------- | ------------------------------------------ | ------------------------- |
+| POST | {[Endpoint name A](#link_to_endpoint_a)} | Creates a {resource}. |
+| GET | {[Endpoint name B](#link_to_endpoint_b)} | Retrieves a {resource}. |
+| | | |
 
 ## {Endpoint name}
 
@@ -130,37 +130,37 @@ The [{authorization method}](#authorization) is required for each API request.
 
 {This section is optional.}
 
-| Path parameter | Type   | Required? | Description                  |
-|----------------|--------|-----------|------------------------------|
-| {id}           | string | Required  | {Unique identifier of user}  |
-|                |        |           |                              |
+| Path parameter | Type | Required? | Description |
+| ---------------- | -------- | ----------- | ------------------------------ |
+| {id} | string | Required | {Unique identifier of user} |
+| | | | |
 
 #### Query parameters
 
 {This section is optional.}
 
-| Query parameter | Type | Required? | Description                             |
-|-----------------|------|-----------|-----------------------------------------|
-| {pageSize}      | int  | Optional  | {The number of items to be returned in a single request. The default value is N.} |
-|                 |      |           |                                         |
+| Query parameter | Type | Required? | Description |
+| ----------------- | ------ | ----------- | ----------------------------------------- |
+| {pageSize} | int | Optional | {The number of items to be returned in a single request. The default value is N.} |
+| | | | |
 
 #### Header parameters
 
 {This section is optional.}
 
-| Header parameter | Type   | Required? | Description                          |
-|------------------|--------|-----------|--------------------------------------|
-| {Content-Type}   | string | Required  | {Media type of the resource. Must be an object.} |
-|                  |        |           |                                      |
+| Header parameter | Type | Required? | Description |
+| ------------------ | -------- | ----------- | -------------------------------------- |
+| {Content-Type} | string | Required | {Media type of the resource. Must be an object.} |
+| | | | |
 
 #### Request body
 
 {This section is optional.}
 
-| Field  | Type   | Required? | Description                      |
-|--------|--------|-----------|----------------------------------|
-| {id}   | string | Required  | {Unique identifier of the user}  |
-| {name} | string | Optional  | {Name of the user}               |
+| Field | Type | Required? | Description |
+| -------- | -------- | ----------- | ---------------------------------- |
+| {id} | string | Required | {Unique identifier of the user} |
+| {name} | string | Optional | {Name of the user} |
 
 ### Request example
 
@@ -170,10 +170,10 @@ The [{authorization method}](#authorization) is required for each API request.
 
 ### Response schema
 
-| Status code | Schema                                  | Description          |
-|-------------|-----------------------------------------|----------------------|
-| `2xx`       | [{ExampleDataType}](#data-model)        | {Describe the result where the request succeeds.} |
-| `4xx`       | [{ExampleErrorType}](#exampleerrortype) | {Describe the result where the request fails with the specified error code.} |
+| Status code | Schema | Description |
+| ------------- | ----------------------------------------- | ---------------------- |
+| `2xx` | [{ExampleDataType}](#data-model) | {Describe the result where the request succeeds.} |
+| `4xx` | [{ExampleErrorType}](#exampleerrortype) | {Describe the result where the request fails with the specified error code.} |
 
 ### Response example
 

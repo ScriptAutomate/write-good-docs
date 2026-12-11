@@ -67,6 +67,7 @@ For every type and what each one is for, see the tables in
 | `scripts/check-leftovers.sh` | Finds template placeholders and boilerplate left behind in a finished draft. |
 | `evals/` | A benchmark that measures whether the skill improves docs, and its [results](evals/RESULTS.md). |
 | `maintainer/` | Tools for maintainers only. See [`CONTRIBUTING.md`](CONTRIBUTING.md). |
+| `.justfile`, `.devcontainer/` | Maintainer tasks and a dev container with their prerequisites. See [`CONTRIBUTING.md`](CONTRIBUTING.md). |
 
 ## Prerequisites
 

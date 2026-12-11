@@ -45,9 +45,26 @@ instead.
 
 Make sure you have:
 
-- Python 3. The sync script uses only the standard library.
+- Python 3. The maintainer scripts use only the standard library.
 - `bash`, `awk` and `grep` for `scripts/check-leftovers.sh`.
+- [skill-validator](https://github.com/agent-ecosystem/skill-validator)
+  to validate the skill.
 - Network access to `gitlab.com` to refresh the templates.
+
+[just](https://just.systems/) is optional. `.justfile` wraps each task
+below; run `just` to list them.
+
+Instead of installing these yourself, you can use the dev container in
+`.devcontainer/`. It has Python 3.15, skill-validator (the version in
+`.devcontainer/skill-validator-version`), just and git. Open the
+repository in an editor that supports dev containers, or use just with
+podman or docker:
+
+```bash
+export USE_CONTAINER_DEV=podman   # or docker
+just build-devcontainer           # once, and after changing .devcontainer/
+just check                        # every task now runs in the container
+```
 
 You don't need git or a clone of the TGDP repository to refresh the
 templates.
@@ -72,7 +89,13 @@ templates.
 
 [skill-validator](https://github.com/agent-ecosystem/skill-validator)
 checks the skill against the Agent Skills spec and reports its token
-cost. Run it from the folder that contains your clone:
+cost. Run it with:
+
+```bash
+maintainer/validate.py   # or: just validate
+```
+
+The script runs this command and prints its report:
 
 ```bash
 skill-validator check --allow-extra-frontmatter --skip-orphans \
@@ -81,9 +104,9 @@ skill-validator check --allow-extra-frontmatter --skip-orphans \
   write-good-docs
 ```
 
-The clone's folder must be named `write-good-docs`, which is what
-`git clone` creates by default. The validator fails if the folder name
-doesn't match the skill's `name`.
+The validator fails if the folder name doesn't match the skill's `name`,
+so the script runs it through a temporary `write-good-docs` symlink, and
+your clone's folder can have any name.
 
 The flags accept choices this repository makes on purpose:
 
@@ -96,8 +119,11 @@ The flags accept choices this repository makes on purpose:
 
 Expect three warnings, for `README.md`, `CONTRIBUTING.md` and `LICENSE`,
 because the repository root is also the skill folder. With only those
-warnings, the command exits with `2`. Treat anything else as a problem
-to fix.
+warnings, `skill-validator` exits with `2` and `maintainer/validate.py`
+exits with `0`. The script exits with `1` and lists anything else, such
+as a new file at the root, which agents could load with the skill. Keep
+maintainer-only files in `maintainer/` or in a dotfile or dot folder,
+as `.justfile` and `.devcontainer/` are.
 
 ## Measure the skill
 
@@ -158,7 +184,7 @@ When TGDP publishes a new release tag:
 1. Run the sync script with the tag:
 
    ```bash
-   maintainer/sync-references.py <tag>
+   maintainer/sync-references.py <tag>   # or: just sync <tag>
    ```
 
    For example, `maintainer/sync-references.py v1.6.0`. The script:

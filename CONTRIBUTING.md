@@ -77,7 +77,12 @@ templates.
 
    ```bash
    scripts/check-leftovers.sh references/readme/template_readme.md README.md
+   # or: just leftovers references/readme/template_readme.md README.md
    ```
+
+   The first argument is the template the doc follows and the second
+   is the doc. The check exits with `1` and lists any template
+   placeholders or boilerplate still in the doc.
 
 3. Validate the skill. See [Validate the skill](#validate-the-skill).
 4. Start a new agent session and try the skill on a real request, such
@@ -124,6 +129,40 @@ exits with `0`. The script exits with `1` and lists anything else, such
 as a new file at the root, which agents could load with the skill. Keep
 maintainer-only files in `maintainer/` or in a dotfile or dot folder,
 as `.justfile` and `.devcontainer/` are.
+
+### Update skill-validator
+
+The dev container installs the skill-validator version named in
+`.devcontainer/skill-validator-version`. To move to a newer release:
+
+1. Find the release tag on the
+   [skill-validator releases page](https://github.com/agent-ecosystem/skill-validator/releases),
+   for example `v1.9.0`.
+2. Put the tag in `.devcontainer/skill-validator-version`, including
+   the leading `v`.
+3. Rebuild the dev container and validate:
+
+   ```bash
+   just build-devcontainer
+   just validate
+   ```
+
+   The build downloads the release for your CPU architecture and stops
+   if it doesn't match the release's checksums file.
+
+4. If `just validate` lists unexpected findings, decide for each one:
+   - If it's a real problem in the skill, fix the skill.
+   - If it flags a choice this repository makes on purpose, add the
+     flag that allows it to `FLAGS` in `maintainer/validate.py`, and a
+     row explaining why to the flags table above. For a new warning
+     about a root file, add the file to `EXPECTED_WARNING_FILES`
+     instead, and list it in the expected warnings above.
+5. Commit `.devcontainer/skill-validator-version` together with any
+   changes from step 4.
+
+If you run skill-validator on your own machine instead of in the dev
+container, install the same version, so your results match everyone
+else's.
 
 ## Measure the skill
 
